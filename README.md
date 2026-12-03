@@ -2,12 +2,11 @@
 
 From basic to advanced: test how well you know Go, refresh your knowledge a bit, or prepare for your coding interview!
 
-All code snippets are verified against Go 1.22+ (tested on Go 1.27.1). Click on any question below to expand the code snippet, options, answer, and explanation.
+All code snippets are verified against Go 1.22+ (tested on Go 1.27.1). Read each question and click **Answer** to reveal the correct answer and explanation.
 
 ---
 
-<details>
-<summary>1. What will this code output?</summary>
+### 1. What will this code output?
 
 ```go
 package main
@@ -31,7 +30,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -47,8 +49,7 @@ Both `a` and `b` therefore point to the same backing array, so modifying `b[0]` 
 
 ---
 
-<details>
-<summary>2. What will this code output?</summary>
+### 2. What will this code output?
 
 ```go
 package main
@@ -70,7 +71,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -83,8 +87,7 @@ In Go, the zero value of both a slice (`[]int`) and a map (`map[string]int`) is 
 
 ---
 
-<details>
-<summary>3. What will this code output?</summary>
+### 3. What will this code output?
 
 ```go
 package main
@@ -108,7 +111,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -124,8 +130,7 @@ Modifying `b[0]` only affects `b`, leaving `a[0]` unchanged as `1`.
 
 ---
 
-<details>
-<summary>4. What will this code output?</summary>
+### 4. What will this code output?
 
 ```go
 package main
@@ -150,7 +155,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -164,8 +172,7 @@ Inside the `if` block, `x := 20` declares a new variable `x` that shadows the ou
 
 ---
 
-<details>
-<summary>5. What will this code output?</summary>
+### 5. What will this code output?
 
 ```go
 package main
@@ -186,7 +193,10 @@ func main() {
 
 **D:** `7`
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -199,8 +209,7 @@ In Go, `len(s)` on a `string` returns the number of **bytes**, not the number of
 
 ---
 
-<details>
-<summary>6. What will this code output?</summary>
+### 6. What will this code output?
 
 ```go
 package main
@@ -222,7 +231,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -236,8 +248,7 @@ In Go, signed and unsigned integer arithmetic wraps around silently on overflow 
 
 ---
 
-<details>
-<summary>7. What will this code output?</summary>
+### 7. What will this code output?
 
 ```go
 package main
@@ -265,7 +276,10 @@ func main() {
 
 **D:** `1 3 10 5`
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -280,8 +294,7 @@ Thus: `A` is `0`, `_` is `1`, `B` is `2`, `C` is `10` (iota is `3`), and `D` is 
 
 ---
 
-<details>
-<summary>8. What will this code output?</summary>
+### 8. What will this code output?
 
 ```go
 package main
@@ -312,7 +325,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -326,8 +342,7 @@ Go's `switch` cases do not fall through by default. Using `fallthrough` transfer
 
 ---
 
-<details>
-<summary>9. What will this code output?</summary>
+### 9. What will this code output?
 
 ```go
 package main
@@ -349,7 +364,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -363,8 +381,7 @@ Wait—let's check! `'a'` is 1 byte (index `0`), so `'é'` starts at byte index 
 
 ---
 
-<details>
-<summary>10. What will this code output?</summary>
+### 10. What will this code output?
 
 ```go
 package main
@@ -392,7 +409,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -405,8 +425,7 @@ In a `for range` loop, the second loop variable (`it`) receives a **copy** of ea
 
 ---
 
-<details>
-<summary>11. What will this code output?</summary>
+### 11. What will this code output?
 
 ```go
 package main
@@ -428,7 +447,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -442,8 +464,7 @@ Reading from a `nil` map is safe in Go and returns the zero value of the map's v
 
 ---
 
-<details>
-<summary>12. What will this code output?</summary>
+### 12. What will this code output?
 
 ```go
 package main
@@ -466,7 +487,10 @@ func main() {
 
 **D:** `3210`
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -479,8 +503,7 @@ Deferred function calls are pushed onto a stack and executed in **LIFO** (last-i
 
 ---
 
-<details>
-<summary>13. What will this code output?</summary>
+### 13. What will this code output?
 
 ```go
 package main
@@ -503,7 +526,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -517,8 +543,7 @@ Arguments to a `defer`red function call are evaluated **immediately** when the `
 
 ---
 
-<details>
-<summary>14. What will this code output?</summary>
+### 14. What will this code output?
 
 ```go
 package main
@@ -545,7 +570,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -559,8 +587,7 @@ In Go, `return 5` assigns `5` to the named return variable `res`, then executes 
 
 ---
 
-<details>
-<summary>15. What will this code output?</summary>
+### 15. What will this code output?
 
 ```go
 package main
@@ -588,7 +615,10 @@ func main() {
 
 **D:** Nondeterministic order
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -602,8 +632,7 @@ A single package or file can define multiple `init()` functions. They execute au
 
 ---
 
-<details>
-<summary>16. What will this code output?</summary>
+### 16. What will this code output?
 
 ```go
 package main
@@ -628,7 +657,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -642,8 +674,7 @@ func main() {
 
 ---
 
-<details>
-<summary>17. What will this code output?</summary>
+### 17. What will this code output?
 
 ```go
 package main
@@ -667,7 +698,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -681,8 +715,7 @@ The full slice expression `a[1:2:2]` sets `b`'s length to `2 - 1 = 1` and caps i
 
 ---
 
-<details>
-<summary>18. What will this code output?</summary>
+### 18. What will this code output?
 
 ```go
 package main
@@ -706,7 +739,10 @@ func main() {
 
 **D:** `[1 2 3 4 99]`
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -720,8 +756,7 @@ func main() {
 
 ---
 
-<details>
-<summary>19. What will this code output?</summary>
+### 19. What will this code output?
 
 ```go
 package main
@@ -745,7 +780,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -758,8 +796,7 @@ The built-in `copy(dst, src)` copies `min(len(dst), len(src))` elements and does
 
 ---
 
-<details>
-<summary>20. What will this code output?</summary>
+### 20. What will this code output?
 
 ```go
 package main
@@ -783,7 +820,10 @@ func main() {
 
 **D:** Nondeterministic result
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -796,8 +836,7 @@ In Go, deleting keys from a map while iterating over it with `for range` in a si
 
 ---
 
-<details>
-<summary>21. What will this code output?</summary>
+### 21. What will this code output?
 
 ```go
 package main
@@ -823,7 +862,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -835,8 +877,7 @@ Map keys in Go must be **comparable**. A struct is comparable only if all of its
 
 ---
 
-<details>
-<summary>22. What will this code output?</summary>
+### 22. What will this code output?
 
 ```go
 package main
@@ -859,7 +900,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -872,8 +916,7 @@ Both `"a"` (present with value `0`) and `"b"` (absent) yield `0` as the value. T
 
 ---
 
-<details>
-<summary>23. What will this code output?</summary>
+### 23. What will this code output?
 
 ```go
 package main
@@ -899,7 +942,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -913,8 +959,7 @@ Two struct values of the same comparable type are equal (`p1 == p2` is `true`) w
 
 ---
 
-<details>
-<summary>24. What will this code output?</summary>
+### 24. What will this code output?
 
 ```go
 package main
@@ -949,7 +994,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -963,8 +1011,7 @@ func main() {
 
 ---
 
-<details>
-<summary>25. What will this code output?</summary>
+### 25. What will this code output?
 
 ```go
 package main
@@ -993,7 +1040,10 @@ func main() {
 
 **D:** `2`
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1006,8 +1056,7 @@ A composite literal like `counter{n: 1}` is **not addressable** in Go. Because `
 
 ---
 
-<details>
-<summary>26. What will this code output?</summary>
+### 26. What will this code output?
 
 ```go
 package main
@@ -1039,7 +1088,10 @@ func main() {
 
 **D:** `0`
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1053,8 +1105,7 @@ In Go, calling a method on a `nil` pointer receiver is completely legal. The `ni
 
 ---
 
-<details>
-<summary>27. What will this code output?</summary>
+### 27. What will this code output?
 
 ```go
 package main
@@ -1091,7 +1142,10 @@ func main() {
 
 **D:** Compilation error: ambiguous selector
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1105,8 +1159,7 @@ When `base` is embedded in `derived`, `who()` is promoted to `derived`, but its 
 
 ---
 
-<details>
-<summary>28. What will this code output?</summary>
+### 28. What will this code output?
 
 ```go
 package main
@@ -1130,7 +1183,10 @@ func main() {
 
 **D:** `hello Hello`
 
-**Answer: D**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1144,8 +1200,7 @@ Strings in Go are immutable. Converting a `[]byte` to a `string` via `string(b)`
 
 ---
 
-<details>
-<summary>29. What will this code output?</summary>
+### 29. What will this code output?
 
 ```go
 package main
@@ -1166,7 +1221,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1180,8 +1238,7 @@ In Go, converting an integer to `string` (`string(65)`) interprets the integer a
 
 ---
 
-<details>
-<summary>30. What will this code output?</summary>
+### 30. What will this code output?
 
 ```go
 package main
@@ -1209,7 +1266,10 @@ func main() {
 
 **D:** `1 0`
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1221,8 +1281,7 @@ By IEEE 754 rules, `NaN != NaN` is always `true`. When `nan` is used as a map ke
 
 ---
 
-<details>
-<summary>31. What will this code output? (Go 1.22+)</summary>
+### 31. What will this code output? (Go 1.22+)
 
 ```go
 package main
@@ -1248,7 +1307,10 @@ func main() {
 
 **D:** `0 0 0`
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1261,8 +1323,7 @@ Since Go 1.22, `for` loop variables have **per-iteration scope** rather than per
 
 ---
 
-<details>
-<summary>32. What will this code output? (Go 1.22+)</summary>
+### 32. What will this code output? (Go 1.22+)
 
 ```go
 package main
@@ -1286,7 +1347,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1300,8 +1364,7 @@ Go 1.22 introduced `range` over integers. `for i := range 4` iterates `i` from `
 
 ---
 
-<details>
-<summary>33. What will this code output?</summary>
+### 33. What will this code output?
 
 ```go
 package main
@@ -1326,7 +1389,10 @@ func main() {
 
 **D:** `3 [0 0 0] 0`
 
-**Answer: D**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1340,8 +1406,7 @@ The built-in `clear` function behaves differently for slices and maps:
 
 ---
 
-<details>
-<summary>34. What will this code output?</summary>
+### 34. What will this code output?
 
 ```go
 package main
@@ -1367,7 +1432,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1381,8 +1449,7 @@ When you unpack a slice into a variadic function using `s...`, Go passes the exi
 
 ---
 
-<details>
-<summary>35. What will this code output?</summary>
+### 35. What will this code output?
 
 ```go
 package main
@@ -1412,7 +1479,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1425,8 +1495,7 @@ An interface value in Go consists of two words: `(dynamic type, dynamic value)`.
 
 ---
 
-<details>
-<summary>36. What will this code output?</summary>
+### 36. What will this code output?
 
 ```go
 package main
@@ -1448,7 +1517,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: D**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1461,8 +1533,7 @@ Comparing two `any` (`interface{}`) values with `==` compiles, because `any` is 
 
 ---
 
-<details>
-<summary>37. What will this code output?</summary>
+### 37. What will this code output?
 
 ```go
 package main
@@ -1493,7 +1564,10 @@ func main() {
 
 **D:** Nothing
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1505,8 +1579,7 @@ The method `speak()` has a pointer receiver (`*dog`). Therefore, `*dog` implemen
 
 ---
 
-<details>
-<summary>38. What will this code output?</summary>
+### 38. What will this code output?
 
 ```go
 package main
@@ -1528,7 +1601,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: D**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1541,8 +1617,7 @@ A single-value type assertion `x.(int)` panics at runtime if `x` does not hold a
 
 ---
 
-<details>
-<summary>39. What will this code output?</summary>
+### 39. What will this code output?
 
 ```go
 package main
@@ -1566,7 +1641,10 @@ func main() {
 
 **D:** Nothing
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1580,8 +1658,7 @@ In a type switch with multiple types in a single `case` (`case int, string:`), t
 
 ---
 
-<details>
-<summary>40. What will this code output?</summary>
+### 40. What will this code output?
 
 ```go
 package main
@@ -1607,7 +1684,10 @@ func main() {
 
 **D:** `true false`
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1620,8 +1700,7 @@ func main() {
 
 ---
 
-<details>
-<summary>41. What will this code output?</summary>
+### 41. What will this code output?
 
 ```go
 package main
@@ -1652,7 +1731,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1665,8 +1747,7 @@ func main() {
 
 ---
 
-<details>
-<summary>42. What will this code output?</summary>
+### 42. What will this code output?
 
 ```go
 package main
@@ -1688,7 +1769,10 @@ func main() {
 
 **D:** Runtime panic: `boom`
 
-**Answer: D**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1702,8 +1786,7 @@ func main() {
 
 ---
 
-<details>
-<summary>43. What will this code output? (Go 1.21+)</summary>
+### 43. What will this code output? (Go 1.21+)
 
 ```go
 package main
@@ -1727,7 +1810,10 @@ func main() {
 
 **D:** Runtime panic (uncaught)
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1741,8 +1827,7 @@ Before Go 1.21, `panic(nil)` caused `recover()` to return `nil`, making it indis
 
 ---
 
-<details>
-<summary>44. What will this code output?</summary>
+### 44. What will this code output?
 
 ```go
 package main
@@ -1767,7 +1852,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1780,8 +1868,7 @@ func main() {
 
 ---
 
-<details>
-<summary>45. What will this code output?</summary>
+### 45. What will this code output?
 
 ```go
 package main
@@ -1808,7 +1895,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1821,8 +1911,7 @@ The tilde `~int` in the generic constraint matches `int` **and** any defined typ
 
 ---
 
-<details>
-<summary>46. What will this code output?</summary>
+### 46. What will this code output?
 
 ```go
 package main
@@ -1846,7 +1935,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1858,8 +1950,7 @@ The type parameter `T` has constraint `any`, which does **not** guarantee compar
 
 ---
 
-<details>
-<summary>47. What will this code output?</summary>
+### 47. What will this code output?
 
 ```go
 package main
@@ -1889,7 +1980,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1903,8 +1997,7 @@ func main() {
 
 ---
 
-<details>
-<summary>48. What will this code output?</summary>
+### 48. What will this code output?
 
 ```go
 package main
@@ -1930,7 +2023,10 @@ func main() {
 
 **D:** `float64`
 
-**Answer: D**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1942,8 +2038,7 @@ When `encoding/json.Unmarshal` decodes into `any` (`interface{}`), it has no tar
 
 ---
 
-<details>
-<summary>49. What will happen when this code runs?</summary>
+### 49. What will happen when this code runs?
 
 ```go
 package main
@@ -1971,7 +2066,10 @@ func main() {
 
 **D:** Prints `Person: Bob`
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -1984,8 +2082,7 @@ func main() {
 
 ---
 
-<details>
-<summary>50. What will this code output?</summary>
+### 50. What will this code output?
 
 ```go
 package main
@@ -2010,7 +2107,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2024,8 +2124,7 @@ Both a `nil` slice (`a`) and an empty non-nil slice (`b := []int{}`) have `len =
 
 ---
 
-<details>
-<summary>51. What will this code output?</summary>
+### 51. What will this code output?
 
 ```go
 package main
@@ -2050,7 +2149,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2062,8 +2164,7 @@ func main() {
 
 ---
 
-<details>
-<summary>52. What will this code output?</summary>
+### 52. What will this code output?
 
 ```go
 package main
@@ -2089,7 +2190,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: D**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2102,8 +2206,7 @@ func main() {
 
 ---
 
-<details>
-<summary>53. What will this code output?</summary>
+### 53. What will this code output?
 
 ```go
 package main
@@ -2128,7 +2231,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2141,8 +2247,7 @@ Closures in Go capture outer variables **by reference**, not by value at closure
 
 ---
 
-<details>
-<summary>54. What will this code output?</summary>
+### 54. What will this code output?
 
 ```go
 package main
@@ -2163,7 +2268,10 @@ func main() {
 
 **D:** Nondeterministic: `main ` (most likely) or `main goroutine ` / `goroutine main `
 
-**Answer: D**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2176,8 +2284,7 @@ When `main` returns, the entire Go process exits immediately without waiting for
 
 ---
 
-<details>
-<summary>55. What will happen when this code runs?</summary>
+### 55. What will happen when this code runs?
 
 ```go
 package main
@@ -2199,7 +2306,10 @@ func main() {
 
 **D:** Blocks silently forever without error
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2213,8 +2323,7 @@ An unbuffered channel (`make(chan int)`) requires a concurrent receiver to be re
 
 ---
 
-<details>
-<summary>56. What will this code output?</summary>
+### 56. What will this code output?
 
 ```go
 package main
@@ -2237,7 +2346,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2251,8 +2363,7 @@ A buffered channel of capacity `2` can hold up to `2` values without a concurren
 
 ---
 
-<details>
-<summary>57. What will this code output?</summary>
+### 57. What will this code output?
 
 ```go
 package main
@@ -2278,7 +2389,10 @@ func main() {
 
 **D:** `7 true 7 false`
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2292,8 +2406,7 @@ Receiving from a closed channel first drains any buffered values (`7, true`). On
 
 ---
 
-<details>
-<summary>58. What will happen when this code runs?</summary>
+### 58. What will happen when this code runs?
 
 ```go
 package main
@@ -2313,7 +2426,10 @@ func main() {
 
 **D:** Runtime panic: send on closed channel
 
-**Answer: D**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2326,8 +2442,7 @@ Sending to a closed channel always triggers a runtime panic (`panic: send on clo
 
 ---
 
-<details>
-<summary>59. What will happen when this code runs?</summary>
+### 59. What will happen when this code runs?
 
 ```go
 package main
@@ -2347,7 +2462,10 @@ func main() {
 
 **D:** Deadlock
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2360,8 +2478,7 @@ Closing an already closed channel (or a `nil` channel) causes a runtime panic: `
 
 ---
 
-<details>
-<summary>60. What will happen when this code runs?</summary>
+### 60. What will happen when this code runs?
 
 ```go
 package main
@@ -2382,7 +2499,10 @@ func main() {
 
 **D:** Runtime fatal error: all goroutines are asleep - deadlock
 
-**Answer: D**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2396,8 +2516,7 @@ Receiving from or sending to a `nil` channel **blocks forever** (unlike closing 
 
 ---
 
-<details>
-<summary>61. What will this code output?</summary>
+### 61. What will this code output?
 
 ```go
 package main
@@ -2426,7 +2545,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2438,8 +2560,7 @@ In a `select` statement, any `case` involving a `nil` channel (`ch1`) is **disab
 
 ---
 
-<details>
-<summary>62. What will this code output?</summary>
+### 62. What will this code output?
 
 ```go
 package main
@@ -2469,7 +2590,10 @@ func main() {
 
 **D:** Nondeterministic: either `one` or `two`
 
-**Answer: D**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2482,8 +2606,7 @@ When multiple `select` cases are ready simultaneously, Go's runtime chooses one 
 
 ---
 
-<details>
-<summary>63. What will this code output?</summary>
+### 63. What will this code output?
 
 ```go
 package main
@@ -2509,7 +2632,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2523,8 +2649,7 @@ Adding a `default` branch makes `select` non-blocking. Because no sender is read
 
 ---
 
-<details>
-<summary>64. What will happen when this code runs?</summary>
+### 64. What will happen when this code runs?
 
 ```go
 package main
@@ -2551,7 +2676,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2564,8 +2692,7 @@ func main() {
 
 ---
 
-<details>
-<summary>65. What will happen when this code runs?</summary>
+### 65. What will happen when this code runs?
 
 ```go
 package main
@@ -2597,7 +2724,10 @@ func main() {
 
 **D:** Prints `work ` and crashes with a deadlock
 
-**Answer: D**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2610,8 +2740,7 @@ func main() {
 
 ---
 
-<details>
-<summary>66. What will happen when this code runs?</summary>
+### 66. What will happen when this code runs?
 
 ```go
 package main
@@ -2641,7 +2770,10 @@ func main() {
 
 **D:** Always deadlocks
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2654,8 +2786,7 @@ Calling `wg.Add(1)` **inside** the spawned goroutine introduces a race condition
 
 ---
 
-<details>
-<summary>67. What will happen when this code runs?</summary>
+### 67. What will happen when this code runs?
 
 ```go
 package main
@@ -2681,7 +2812,10 @@ func main() {
 
 **D:** Runtime fatal error: all goroutines are asleep - deadlock
 
-**Answer: D**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2694,8 +2828,7 @@ func main() {
 
 ---
 
-<details>
-<summary>68. What will this code output?</summary>
+### 68. What will this code output?
 
 ```go
 package main
@@ -2728,7 +2861,10 @@ func main() {
 
 **D:** Uncaught panic
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2741,8 +2877,7 @@ func main() {
 
 ---
 
-<details>
-<summary>69. What happens if two goroutines concurrently write to the same `map` without synchronization, even with `defer recover()`?</summary>
+### 69. What happens if two goroutines concurrently write to the same `map` without synchronization, even with `defer recover()`?
 
 ```go
 package main
@@ -2772,7 +2907,10 @@ func main() {
 
 **D:** Fatal runtime error (`concurrent map writes`) that cannot be recovered
 
-**Answer: D**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2785,8 +2923,7 @@ Go's built-in `map` is not safe for concurrent writes. When the runtime detects 
 
 ---
 
-<details>
-<summary>70. What will this code output?</summary>
+### 70. What will this code output?
 
 ```go
 package main
@@ -2814,7 +2951,10 @@ func main() {
 
 **D:** `context deadline exceeded`
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2828,8 +2968,7 @@ Canceling a parent `context.Context` immediately propagates cancellation down to
 
 ---
 
-<details>
-<summary>71. What will this code output?</summary>
+### 71. What will this code output?
 
 ```go
 package main
@@ -2857,7 +2996,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2870,8 +3012,7 @@ In Go, `context.WithValue` compares keys by both **type and value**. Even though
 
 ---
 
-<details>
-<summary>72. What will this code output?</summary>
+### 72. What will this code output?
 
 ```go
 package main
@@ -2899,7 +3040,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2911,8 +3055,7 @@ Unlike `sync.Mutex`, `sync.RWMutex` allows multiple concurrent read locks (`RLoc
 
 ---
 
-<details>
-<summary>73. What will this code output?</summary>
+### 73. What will this code output?
 
 ```go
 package main
@@ -2938,7 +3081,10 @@ func main() {
 
 **D:** Deadlock
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2950,8 +3096,7 @@ The parameter `ch chan<- int` is a **send-only** channel. Attempting to receive 
 
 ---
 
-<details>
-<summary>74. What will this code output?</summary>
+### 74. What will this code output?
 
 ```go
 package main
@@ -2974,7 +3119,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -2987,8 +3135,7 @@ For a channel, `len(ch)` returns the number of elements currently queued in the 
 
 ---
 
-<details>
-<summary>75. What will happen when this code runs?</summary>
+### 75. What will happen when this code runs?
 
 ```go
 package main
@@ -3022,7 +3169,10 @@ func main() {
 
 **D:** Uncaught panic crashes the entire program
 
-**Answer: D**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3034,8 +3184,7 @@ func main() {
 
 ---
 
-<details>
-<summary>76. On a 64-bit architecture, what will this code output?</summary>
+### 76. On a 64-bit architecture, what will this code output?
 
 ```go
 package main
@@ -3070,7 +3219,10 @@ func main() {
 
 **D:** `24 24`
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3086,8 +3238,7 @@ Reordering fields from largest to smallest alignment can significantly reduce me
 
 ---
 
-<details>
-<summary>77. What will this code output?</summary>
+### 77. What will this code output?
 
 ```go
 package main
@@ -3112,7 +3263,10 @@ func main() {
 
 **D:** `8 8000`
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3124,8 +3278,7 @@ An empty struct `struct{}` occupies `0` bytes in memory. An array of `1000` zero
 
 ---
 
-<details>
-<summary>78. On a 64-bit architecture, what will this code output?</summary>
+### 78. On a 64-bit architecture, what will this code output?
 
 ```go
 package main
@@ -3150,7 +3303,10 @@ func main() {
 
 **D:** `16 40`
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3164,8 +3320,7 @@ func main() {
 
 ---
 
-<details>
-<summary>79. What will this code output?</summary>
+### 79. What will this code output?
 
 ```go
 package main
@@ -3191,7 +3346,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3203,8 +3361,7 @@ Unlike C/C++, returning a pointer to a local variable is completely safe in Go. 
 
 ---
 
-<details>
-<summary>80. What will this code output?</summary>
+### 80. What will this code output?
 
 ```go
 package main
@@ -3231,7 +3388,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3245,8 +3405,7 @@ func main() {
 
 ---
 
-<details>
-<summary>81. What will this code output? (Go 1.20+)</summary>
+### 81. What will this code output? (Go 1.20+)
 
 ```go
 package main
@@ -3273,7 +3432,10 @@ func main() {
 
 **D:** `false true`
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3285,8 +3447,7 @@ Slicing a string (`s[:5]`) creates a new string header pointing to the **same** 
 
 ---
 
-<details>
-<summary>82. What will this code output?</summary>
+### 82. What will this code output?
 
 ```go
 package main
@@ -3308,7 +3469,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3322,8 +3486,7 @@ func main() {
 
 ---
 
-<details>
-<summary>83. What will this code output?</summary>
+### 83. What will this code output?
 
 ```go
 package main
@@ -3354,7 +3517,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3367,8 +3533,7 @@ func main() {
 
 ---
 
-<details>
-<summary>84. What will this code output?</summary>
+### 84. What will this code output?
 
 ```go
 package main
@@ -3395,7 +3560,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3408,8 +3576,7 @@ func main() {
 
 ---
 
-<details>
-<summary>85. What will this code output?</summary>
+### 85. What will this code output?
 
 ```go
 package main
@@ -3438,7 +3605,10 @@ func main() {
 
 **D:** Nondeterministic between `AB3` and `BA3`
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3451,8 +3621,7 @@ Unlike C/C++ where argument evaluation order is unspecified, Go's language speci
 
 ---
 
-<details>
-<summary>86. What will this code output?</summary>
+### 86. What will this code output?
 
 ```go
 package main
@@ -3482,7 +3651,10 @@ func main() {
 
 **D:** `done`
 
-**Answer: D**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3494,8 +3666,7 @@ Go uses **short-circuit evaluation** for `&&` and `||`. In `false && sideEffect(
 
 ---
 
-<details>
-<summary>87. What will this code output?</summary>
+### 87. What will this code output?
 
 ```go
 package main
@@ -3522,7 +3693,10 @@ func main() {
 
 **D:** `xxx012`
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3535,8 +3709,7 @@ func main() {
 
 ---
 
-<details>
-<summary>88. What will this code output?</summary>
+### 88. What will this code output?
 
 ```go
 package main
@@ -3559,7 +3732,10 @@ skip:
 
 **D:** Compilation error
 
-**Answer: D**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3571,8 +3747,7 @@ Go forbids `goto` statements from jumping over any variable declaration into a s
 
 ---
 
-<details>
-<summary>89. What will this code output?</summary>
+### 89. What will this code output?
 
 ```go
 package main
@@ -3601,7 +3776,10 @@ func main() {
 
 **D:** `1`
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3613,8 +3791,7 @@ A naked `return` is forbidden when a named return parameter (`x`) is shadowed by
 
 ---
 
-<details>
-<summary>90. What will this code output?</summary>
+### 90. What will this code output?
 
 ```go
 package main
@@ -3637,7 +3814,10 @@ func main() {
 
 **D:** Nondeterministic: iteration order is randomized
 
-**Answer: D**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3649,8 +3829,7 @@ Go intentionally randomizes map iteration order starting at a random bucket offs
 
 ---
 
-<details>
-<summary>91. What will happen when this code runs?</summary>
+### 91. What will happen when this code runs?
 
 ```go
 package main
@@ -3682,7 +3861,10 @@ func main() {
 
 **D:** Deadlock
 
-**Answer: D**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3695,8 +3877,7 @@ func main() {
 
 ---
 
-<details>
-<summary>92. What will this code output?</summary>
+### 92. What will this code output?
 
 ```go
 package main
@@ -3731,7 +3912,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3744,8 +3928,7 @@ func main() {
 
 ---
 
-<details>
-<summary>93. What can this code output after `runtime.GC()`?</summary>
+### 93. What can this code output after `runtime.GC()`?
 
 ```go
 package main
@@ -3772,7 +3955,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3785,8 +3971,7 @@ func main() {
 
 ---
 
-<details>
-<summary>94. What will this code output? (Go 1.20+)</summary>
+### 94. What will this code output? (Go 1.20+)
 
 ```go
 package main
@@ -3812,7 +3997,10 @@ func main() {
 
 **D:** Runtime panic
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3825,8 +4013,7 @@ func main() {
 
 ---
 
-<details>
-<summary>95. What will this code output?</summary>
+### 95. What will this code output?
 
 ```go
 package main
@@ -3853,7 +4040,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3866,8 +4056,7 @@ Assigning a value type `p` (`point{x: 1}`) to an interface `any` **copies** `p` 
 
 ---
 
-<details>
-<summary>96. What will this code output? (Go 1.21+)</summary>
+### 96. What will this code output? (Go 1.21+)
 
 ```go
 package main
@@ -3892,7 +4081,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3906,8 +4098,7 @@ func main() {
 
 ---
 
-<details>
-<summary>97. What will this code output?</summary>
+### 97. What will this code output?
 
 ```go
 package main
@@ -3936,7 +4127,10 @@ func main() {
 
 **D:** Compilation error
 
-**Answer: A**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3948,8 +4142,7 @@ Ranging over a `nil` slice or a `nil` map is completely safe in Go and simply ex
 
 ---
 
-<details>
-<summary>98. What will this code output?</summary>
+### 98. What will this code output?
 
 ```go
 package main
@@ -3977,7 +4170,10 @@ func main() {
 
 **D:** `big`
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -3989,8 +4185,7 @@ A `switch` statement without a tag expression is equivalent to `switch true`. Ea
 
 ---
 
-<details>
-<summary>99. What will this code output?</summary>
+### 99. What will this code output?
 
 ```go
 package main
@@ -4017,7 +4212,10 @@ func main() {
 
 **D:** Uncaught panic
 
-**Answer: C**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
@@ -4032,8 +4230,7 @@ Even when `panic("err")` occurs, all deferred calls already registered on the st
 
 ---
 
-<details>
-<summary>100. What will this code output?</summary>
+### 100. What will this code output?
 
 ```go
 package main
@@ -4059,7 +4256,10 @@ func main() {
 
 **D:** Uncaught panic
 
-**Answer: B**
+<details>
+<summary><b>Answer</b></summary>
+
+#### Answer: A
 
 **Explanation:**
 
